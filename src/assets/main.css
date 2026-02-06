@@ -1,0 +1,14 @@
+:root {
+  --primary: #42b883;
+  --primary-dark: #369f6e;
+  --dark: #0f172a;
+  --light: #f8fafc;
+  --danger: #ef4444;
+  --radius: 12px;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: linear-gradient(120deg, #f0fdf4, #ecfeff);
+  min-height: 100vh;
+}
